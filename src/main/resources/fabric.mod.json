@@ -1,0 +1,16 @@
+{
+	"schemaVersion": 1,
+	"id": "norepairpenalty",
+	"version": "${version}",
+	"name": "No Repair Penalty",
+	"description": "Repairing an item with its repair material in an anvil no longer increases its prior-work penalty. Everything else is vanilla.",
+	"authors": ["You"],
+	"license": "MIT",
+	"environment": "*",
+	"mixins": ["norepairpenalty.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.11",
+		"java": ">=21"
+	}
+}
